@@ -19,3 +19,13 @@ Value equals current unlevered cash flow times (1 + growth) divided by (discount
 
 ## Limits
 Inputs are fictional. Discount must exceed growth. A growing company may need a multi year forecast and explicit reinvestment assumptions.
+
+## Research interpretation
+
+**Working view.** A small spread between discount and perpetual growth rates makes terminal value unstable.
+
+**Evidence and calculation.** At 10% discount and cash flow of 100, increasing growth from 1% to 3% raises value from 1,122.2 to 1,471.4. The 2% case is 1,275.
+
+**Counterargument.** A perpetuity is a simplification and growth requires reinvestment; discount must exceed growth.
+
+**Decision and monitoring.** Use a multi-stage forecast when the implied terminal assumptions cannot be supported by mature economics.
