@@ -1,16 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img">
-<title>Terminal valuation sensitivity</title>
-<rect width="800" height="420" rx="14" fill="#F5F8FC"/>
-<g font-family="Arial,sans-serif">
-<text x="28" y="37" font-size="23" font-weight="700" fill="#172B4D">Terminal valuation sensitivity</text>
-<text x="28" y="63" font-size="14" fill="#475569">Illustrative scenario · Value at 10% discount</text>
-<path d="M 90 330.0 H 760" stroke="#D5DFEA"/><text x="80" y="334.0" text-anchor="end" font-size="12" fill="#475569">0.0</text>
-<path d="M 90 285.0 H 760" stroke="#D5DFEA"/><text x="80" y="289.0" text-anchor="end" font-size="12" fill="#475569">294.3</text>
-<path d="M 90 240.0 H 760" stroke="#D5DFEA"/><text x="80" y="244.0" text-anchor="end" font-size="12" fill="#475569">588.6</text>
-<path d="M 90 195.0 H 760" stroke="#D5DFEA"/><text x="80" y="199.0" text-anchor="end" font-size="12" fill="#475569">882.9</text>
-<path d="M 90 150.0 H 760" stroke="#D5DFEA"/><text x="80" y="154.0" text-anchor="end" font-size="12" fill="#475569">1177.1</text>
-<path d="M 90 105.0 H 760" stroke="#D5DFEA"/><text x="80" y="109.0" text-anchor="end" font-size="12" fill="#475569">1471.4</text>
-<rect x="174.3" y="158.4" width="68" height="171.6" rx="4" fill="#087E8B"/><text x="208.3" y="357" text-anchor="middle" font-size="13" fill="#334155">1% growth</text>
-<rect x="391.0" y="135.0" width="68" height="195.0" rx="4" fill="#087E8B"/><text x="425.0" y="357" text-anchor="middle" font-size="13" fill="#334155">2% growth</text>
-<rect x="607.7" y="105.0" width="68" height="225.0" rx="4" fill="#087E8B"/><text x="641.7" y="357" text-anchor="middle" font-size="13" fill="#334155">3% growth</text>
-<text x="28" y="399" font-size="12" fill="#64748B">Mina Li | Educational research · assumptions in README</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" role="img"><title>Terminal value sensitivity</title><rect width="800" height="460" rx="16" fill="#F5F8FC"/><g font-family="Arial,sans-serif"><text x="30" y="40" font-size="24" font-weight="700" fill="#172B4D">Terminal value sensitivity</text><text x="30" y="67" font-size="14" fill="#475569">Cash flow 100 · value = FCF × (1 + g) / (r − g)</text><text x="395" y="103" text-anchor="middle" font-size="14" fill="#334155">Terminal growth rate</text>
+<text x="230" y="132" text-anchor="middle" font-size="15" fill="#334155">1%</text>
+<text x="400" y="132" text-anchor="middle" font-size="15" fill="#334155">2%</text>
+<text x="570" y="132" text-anchor="middle" font-size="15" fill="#334155">3%</text>
+<text x="115" y="190" text-anchor="end" font-size="15" fill="#334155">8%</text>
+<rect x="151" y="145" width="158" height="74" rx="7" fill="#16858C"/><text x="230" y="190" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">1442.9</text>
+<rect x="321" y="145" width="158" height="74" rx="7" fill="#16858C"/><text x="400" y="190" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">1700.0</text>
+<rect x="491" y="145" width="158" height="74" rx="7" fill="#075D66"/><text x="570" y="190" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">2060.0</text>
+<text x="115" y="275" text-anchor="end" font-size="15" fill="#334155">10%</text>
+<rect x="151" y="230" width="158" height="74" rx="7" fill="#C1E3E1"/><text x="230" y="275" text-anchor="middle" font-size="20" font-weight="700" fill="#172B4D">1122.2</text>
+<rect x="321" y="230" width="158" height="74" rx="7" fill="#66B5B3"/><text x="400" y="275" text-anchor="middle" font-size="20" font-weight="700" fill="#172B4D">1275.0</text>
+<rect x="491" y="230" width="158" height="74" rx="7" fill="#16858C"/><text x="570" y="275" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">1471.4</text>
+<text x="115" y="360" text-anchor="end" font-size="15" fill="#334155">12%</text>
+<rect x="151" y="315" width="158" height="74" rx="7" fill="#C1E3E1"/><text x="230" y="360" text-anchor="middle" font-size="20" font-weight="700" fill="#172B4D">918.2</text>
+<rect x="321" y="315" width="158" height="74" rx="7" fill="#C1E3E1"/><text x="400" y="360" text-anchor="middle" font-size="20" font-weight="700" fill="#172B4D">1020.0</text>
+<rect x="491" y="315" width="158" height="74" rx="7" fill="#66B5B3"/><text x="570" y="360" text-anchor="middle" font-size="20" font-weight="700" fill="#172B4D">1144.4</text>
+<text x="30" y="423" font-size="13" fill="#475569">Rows: discount rate · Columns: perpetual growth · Illustrative units</text></g></svg>
