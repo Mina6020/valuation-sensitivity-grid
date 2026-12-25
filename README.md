@@ -1,5 +1,14 @@
 # Valuation sensitivity grid
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Fictional cash flow of 100, discount rate of 10% and varying perpetual growth.
+
+[Calculation code](analysis.py)
+
+
 Explore the effect of discount and terminal growth rates on a steady state cash flow valuation.
 
 ## Run
