@@ -4,7 +4,7 @@
 
 ![Scenario analysis](scenario-chart.svg)
 
-Fictional cash flow of 100, discount rate of 10% and varying perpetual growth.
+Fictional cash flow of 100. The heatmap varies discount rates of 8%, 10% and 12% against perpetual growth of 1%, 2% and 3%.
 
 [Calculation code](analysis.py)
 
